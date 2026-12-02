@@ -1,0 +1,616 @@
+/* Application layout */
+
+.main-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  background: #142638;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 18px;
+}
+
+.sidebar-brand {
+  padding: 0 12px;
+  margin-bottom: 40px;
+}
+
+.sidebar-brand h2 {
+  margin: 0;
+  font-size: 25px;
+  letter-spacing: -0.8px;
+}
+
+.sidebar-brand p {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.sidebar-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-item {
+  width: 100%;
+  padding: 13px 14px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #cbd5e1;
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nav-item.active {
+  background: #29475c;
+  color: #5eead4;
+  font-weight: 600;
+}
+
+.nav-item:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 20px 12px 0;
+  border-top: 1px solid #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* Header */
+
+.header {
+  min-height: 80px;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.header p {
+  margin: 5px 0 0;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.environment-badge {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Page content */
+
+.page-content {
+  flex: 1;
+  padding: 32px;
+}
+
+.dashboard h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #142638;
+}
+
+.page-description {
+  margin: 8px 0 24px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+
+/* Dashboard status cards */
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.status-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+.status-card-title {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.status-card-value {
+  margin: 14px 0 8px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #142638;
+}
+
+.status-card-description {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #64748b;
+}
+
+/* Equipment section */
+
+.equipment-section {
+  margin-top: 36px;
+}
+
+.section-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #142638;
+}
+
+.section-description {
+  margin: 8px 0 20px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.device-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.device-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.device-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.device-card-header h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #142638;
+}
+
+.device-model {
+  margin: 8px 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.device-description {
+  margin: 8px 0 24px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #475569;
+}
+
+/* Device status */
+
+.device-status {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.device-status.unknown {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.device-status.online {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.device-status.offline {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.device-status.simulation {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+/* Device details button */
+
+.device-card-footer {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.details-button {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 13px;
+}
+
+.details-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Recent activity */
+
+.activity-section {
+  margin-top: 30px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+
+/* Live machine telemetry */
+
+.telemetry-panel {
+  margin-top: 30px;
+  padding: 26px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.telemetry-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.telemetry-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.telemetry-info-grid>div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.telemetry-info-grid span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.telemetry-info-grid strong {
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: capitalize;
+  color: #142638;
+}
+
+.telemetry-subtitle {
+  margin: 24px 0 16px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.coordinate-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.coordinate-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 20px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.coordinate-label {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.coordinate-value {
+  font-size: 30px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #142638;
+}
+
+.coordinate-unit {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.axis-state {
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.axis-state.homed {
+  color: #166534;
+}
+
+.axis-state.not-homed {
+  color: #92400e;
+}
+
+.telemetry-warning {
+  margin-top: 18px;
+  padding: 12px 16px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 6px;
+  color: #92400e;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.telemetry-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 12px;
+  color: #64748b;
+}
+
+
+/* Application navigation */
+
+.sidebar-nav a {
+  display: block;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.devices-page h1,
+.p1-device-page h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #142638;
+}
+
+.devices-page .device-grid {
+  margin-top: 28px;
+}
+
+.device-link {
+  display: block;
+  margin-top: auto;
+  padding: 12px 16px;
+  background: #0f766e;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+.device-link:hover {
+  background: #115e59;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #0f766e;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.control-section {
+  margin-top: 30px;
+}
+
+.control-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 18px;
+}
+
+.control-card {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.control-card h3 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  color: #142638;
+}
+
+.control-card p {
+  margin: 0 0 24px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.control-card button {
+  width: 100%;
+  margin-top: auto;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.homing-card {
+  container-type: inline-size;
+}
+
+.homing-card .homing-mode {
+  margin: 0 0 12px;
+  font-size: 13px;
+}
+
+.homing-card .homing-notice {
+  margin: 0 0 16px;
+}
+
+.homing-card .homing-primary {
+  margin-top: 0;
+  border-color: #99d5cd;
+  background: #e0f2ef;
+  color: #356660;
+  font-weight: 600;
+}
+
+.homing-axis-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.homing-axis {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.homing-axis button {
+  margin-top: 0;
+  padding-inline: 4px;
+  color: #475569;
+}
+
+.homing-axis .axis-state.unknown {
+  color: #64748b;
+}
+
+@container (max-width: 200px) {
+  .homing-axis-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+  .control-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .main-layout:has(.p1-device-page) {
+    flex-direction: column;
+  }
+
+  .main-layout:has(.p1-device-page) .sidebar {
+    width: 100%;
+  }
+
+  .p1-device-page .control-card {
+    padding: 16px;
+  }
+}
+
+
+@media (max-width: 1000px) {
+  .telemetry-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .coordinate-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Responsive dashboard */
+
+@media (max-width: 1200px) {
+  .status-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .device-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+
+  .status-grid,
+  .device-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-content {
+    padding: 20px;
+  }
+}
